@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja de Sorvete</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+    <header class="navbar navbar-expand-lg sticky-top" id="cabecalho">
+        <div class="container">
+            <h1 class="navbar-brand section-titile">Sorvetão do Sunday</h1>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="menu-navecao">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <nav class="navbar-collapse collapse justify-content-end" id="menu-navegacao">
+                <ul class="nav nav-pills d-block d-md-flex">
+                    <li class="nav-item fw-bold">
+                        <a href="#sobre-a-sorveteria" class="nav-link section-titile">
+                            Sobre a sorveteria
+                        </a>
+                    </li>
+                    <li class="nav-item fw-bold section-titile">
+                        <a href="#sabores" class="nav-link">
+                            Sabores
+                        </a>
+                    </li>
+                    <li class="nav-item fw-bold section-titile">
+                        <a href="#fale-conosco" class="nav-link">
+                            Entre em contato
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div data-bs-spy="scroll" data-bs-target="cabecalho" data-bs-smooth-scroll="true">
+        <section id="sobre-a-sorveteria">
+            <div class="carousel slide" data-bs-ride="carousel" id="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active" data-bs-interval="3000">
+                        <img src="images do projeto/slide/kerdkanno-ice-cream-5928048_1920.jpg">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="./images do projeto/slide/stocksnap-ice-cream-2576622_1920.jpg">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="images do projeto/slide/stocksnap-ice-cream-926426_1920.jpg">
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carousel" class="active" data-bs-slide-to="0"></button>
+                        <button type="button" data-bs-target="#carousel" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#carousel" data-bs-slide-to="2"></button>
+                    </div>
+                </div>
+                <div class="mt-5 mb-5">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-md-5">
+                                <img src="./images do projeto/Banner do site/istockphoto-1922618743-612x612.jpg" class="d-block w-100 rounded" alt="Foto da variedade de sorvetes">
+                            </div>
+                            <div class="col-md-7">
+                                <h2 class="section-titile fw-bold">Sobre a sorveteria</h2>
+                                <p>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus deleniti assumenda repudiandae sapiente, omnis dignissimos nihil et cupiditate dolorum molestias. Consequatur eaque iure illum facere sapiente veritatis at modi non!
+                                </p>
+                                <h3 class="section-titile fw-bold">Sobre a nossa tradição</h3>
+                                <p>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Et suscipit adipisci illum quos numquam deserunt molestiae, quia quod modi harum ducimus sint nemo officiis, tempore sunt! Consequuntur blanditiis eligendi sunt!
+                                </p>
+                                <ul>
+                                    <li>item 1</li>
+                                    <li>item 2</li>
+                                    <li>item 3</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="sabores" id="sabores">
+            <div class="container">  
+                <div class="row">
+                    <h1 class="section-titile fw-bold">Sabores</h1>
+                    <div class="col-md-6 col-lg-4 mb-3">
+                        <div class="card">
+                            <div class="card-header fw-bold">
+                                Sabor Morango
+                            </div>
+                            <img id="img-do-card" class="d-block rounded" src="./images do projeto/sabores/sabor morango.jpg" alt="Sorvete sabor morango">
+                            <div class="card-body">
+                                <h4 class="card-title fw-bold">Morango</h4>
+                                <h5 class="card-subtitle fw-bold">Ingredientes</h5>
+                                <p class="card-text">
+                                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Earum explicabo vel est. Atque ullam, rem nam esse, dolor obcaecati.
+                                </p>
+                                <a href="#" class="btn btn-success">Comprar Lote</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 mb-3">
+                        <div class="card">
+                            <div class="card-header fw-bold">
+                                Sabor Chocolate
+                            </div>
+                            <img id="img-do-card" class="d-block rounded" src="./images do projeto/sabores/sabor chocolate.jpg" alt="Sorvete sabor Chocolate">
+                            <div class="card-body">
+                                <h4 class="card-title fw-bold">Chocolate</h4>
+                                <h5 class="card-subtitle fw-bold">Ingredientes</h5>
+                                <p class="card-text">
+                                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Earum explicabo vel est. Atque ullam, rem nam esse, dolor obcaecati.
+                                </p>
+                                <a href="#" class="btn btn-success">Comprar Lote</a>
+                            </div>
+                        </div>
+                    </div>
+                <div class="col-md-6 col-lg-4 mb-3">
+                    <div class="card">
+                        <div class="card-header fw-bold">
+                            Sabor Creme
+                        </div>
+                        <img id="img-do-card" class="d-block rounded" src="./images do projeto/sabores/sabor creme.jpg" alt="Sorvete sabor Creme">
+                        <div class="card-body">
+                            <h4 class="card-title fw-bold">Creme</h4>
+                            <h5 class="card-subtitle fw-bold">Ingredientes</h5>
+                            <p class="card-text">
+                                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Earum explicabo vel est. Atque ullam, rem nam esse, dolor obcaecati.
+                            </p>
+                            <a href="#" class="btn btn-success">Comprar Lote</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section id="fale-conosco">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-7 mb-5 mt-5">
+                        <h2 class="section-titile fw-bold mb-5">Fale conosco</h2>
+                        <form>
+                            <div class="mb-3">
+                                <label for="name" class="form-label fw-bold text-colored">Seu Nome</label>
+                                <input type="text" id="nome" class="form-control" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label fw-bold text-colored">Seu E-mail</label>
+                                <input type="email" id="email" class="form-control" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="telefone" class="form-label fw-bold text-colored">Seu Telefone(Opcional)</label>
+                                <input type="tel" id="telefone" class="form-control">
+                            </div>
+                            <div class="mb-3">
+                                <label for="mensagem" class="form-label fw-bold text-colored">Sua mensagem</label>
+                                <textarea id="mensagem" class="form-control" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-success fw-bold">Enviar</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
